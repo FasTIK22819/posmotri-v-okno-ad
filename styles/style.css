@@ -167,6 +167,10 @@ ol {
   margin-bottom: 5px;
 }
 
+.search-form__fieldset:first-of-type {
+  margin-right: 40px;
+}
+
 .content__card-link {
   display: block;
   text-decoration: none;
@@ -291,6 +295,7 @@ ol {
   justify-content: center;
   padding: 0;
   flex-shrink: 0;
+  margin-left: auto;
 }
 
 .more-button {
