@@ -61,9 +61,13 @@ ol {
 }
 
 .result {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
   width: 711px;
   height: 456px;
   margin-top: auto;
+  gap: 16px;
 }
 
 .result__video-container {
@@ -207,7 +211,7 @@ ol {
   gap: 5px;
   border: none;
   width: 225px;
-  height: 54px;
+  height: 49px;
 }
 
 .search-form__label {
@@ -216,6 +220,58 @@ ol {
   width: fit-content;
   gap: 5px;
   width: 100%;
+}
+
+.search-form__label:hover:has(:not(:first-of-type)) {
+  text-decoration: underline;
+}
+
+.search-form__label:focus:has(:not(:first-of-type)) {
+  outline: 1px solid black;
+}
+
+.button {
+  height: 34px;
+  background-color: transparent;
+  border: 1px solid #FFFFFF;
+  font-family: Fira Sans Condensed;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 18px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #FFFFFF;
+}
+
+.search-form__submit-button {
+  display: flex;
+  width: 194px;
+  align-self: flex-end;
+  align-items: center;
+  justify-content: center;
+}
+
+.more-button {
+  flex-shrink: 0;     /* запрещаем сжатие по главной оси */
+  min-height: 34px;
+}
+
+.button:hover {
+  text-decoration: underline;
+}
+
+.button:active {
+  background-color: #545050;
+}
+
+.button:focus {
+  outline: transparent;
+}
+
+.button:focus-visible {
+  outline: 1px solid #FFFFFF;
 }
 
 .search-form__textfield {
