@@ -108,23 +108,12 @@ ol {
   gap: 30px;
 }
 
-.preloader {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  z-index: 1;
-  background-color: rgb(27 25 25 / 0.7); 
-}
-
 .title {
   margin-bottom: 26px;
   font-family: Oswald;
   font-weight: 700;
   font-style: Bold;
   font-size: 75px;
-  leading-trim: NONE;
   line-height: 94%;
   letter-spacing: 0%;
   text-transform: uppercase;
@@ -282,7 +271,6 @@ ol {
   font-weight: 700;
   font-style: Bold;
   font-size: 18px;
-  leading-trim: NONE;
   line-height: 100%;
   letter-spacing: 0%;
   text-align: center;

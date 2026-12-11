@@ -4,7 +4,8 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  background: #545050;
+  z-index: 1;
+  background-color: rgb(27 25 25 / 0.7); 
 }
 
 .preloader-chasing-squares {
