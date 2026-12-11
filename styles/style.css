@@ -243,6 +243,7 @@ ol {
   border: none;
   width: 225px;
   height: 49px;
+  flex-shrink: 0;
 }
 
 .search-form__label {
